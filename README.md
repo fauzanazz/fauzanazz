@@ -1,58 +1,33 @@
-<div align="center">
+# Muhammad Fauzan Azhim
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Fauzan%20Azhim&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=shaders%20%C2%B7%20VR%20%C2%B7%20tools%20that%20scratch%20my%20own%20itch&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Fauzan Azhim" />
+Software engineer. I build backend services, full-stack web applications, and cloud infrastructure, with a focus on AI systems (RAG, agents, MCP).
+B.Eng. Informatics Engineering, Institut Teknologi Bandung (2022–2026). Based in Indonesia.
 
-<a href="https://github.com/fauzanazz">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=7AA2F7&center=true&vCenter=true&width=620&lines=I+make+pixels+do+things+they+shouldn't.;Procedural+worlds%2C+one+collapsed+wave+at+a+time.;Currently+arguing+with+a+shader+compiler.;dotfiles+are+a+personality+trait." alt="Typing animation" />
-</a>
+[Email](mailto:mfauzan.az23@gmail.com) · [LinkedIn](https://www.linkedin.com/in/fauzanazhim/) · [Portfolio](https://fauzanazhim.site/)
 
-<br />
+## Experience
 
-<img src="https://komarev.com/ghpvc/?username=fauzanazz&style=flat-square&color=7aa2f7&label=profile+views" alt="Profile views" />
-<a href="https://github.com/fauzanazz?tab=followers"><img src="https://img.shields.io/github/followers/fauzanazz?style=flat-square&color=bb9af7&label=followers" alt="Followers" /></a>
-<a href="mailto:mfauzan.az23@gmail.com"><img src="https://img.shields.io/badge/email-say%20hi-9ece6a?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+| Period | Role | Work |
+|---|---|---|
+| Nov 2025 – May 2026 | AI Engineer, Stealth AI Company | MCP-enabled AI chat and RAG document retrieval (Voyage AI, pgvector), deployed on AWS with Terraform. |
+| Sep 2025 | AI Engineer Intern, Opsfy | Automated fact-checking and risk-review workflow over 10+ sources that reduced manual review time by 60%. |
+| Jun–Sep 2025 | Software Engineer Intern, OCBC Indonesia | API Gateway management portal that automated configuration for 1,000+ APIs (Spring Boot, React, TypeScript). |
+| Nov 2024 – May 2025 | Backend Developer, Jawara UTBK | Multi-method payment system and Django/PostgreSQL APIs for 1,000+ concurrent users. |
+| Aug 2024 – Aug 2026 | Teaching Assistant, ITB | Reviewed labs and mentored students in the Laboratory of Engineering and Computational Sciences. |
 
-</div>
+## Selected projects
 
----
+| Project | What it is | Stack |
+|---|---|---|
+| [pillar](https://github.com/fauzanazz/pillar) | Contract drafting, management, and AI-assisted risk assessment for Indonesian legal workflows | Next.js, Hono, FastAPI, PostgreSQL, RabbitMQ |
+| [katalis](https://github.com/fauzanazz/katalis) | Agentic talent-discovery platform for children, with human review for safety-critical results ([live](https://katalis.vercel.app)) | React, TanStack Start |
+| [AgenticStorageRAG](https://github.com/fauzanazz/AgenticStorageRAG) | Agentic knowledge-graph RAG with autonomous reasoning and document ingestion | FastAPI, Next.js, Neo4j, pgvector |
+| [claude-harness](https://github.com/fauzanazz/claude-harness) | Sandboxed Claude Agent SDK execution platform with permissions, pooling, and SSE | Python, Docker, Firecracker |
+| [ml-engineering](https://github.com/fauzanazz/ml-engineering) | ML workspace for training, evaluation, serving, and monitoring; published on PyPI | Python |
+| [rx6600-qwen](https://github.com/fauzanazz/rx6600-qwen) | Custom Vulkan inference engine with an OpenAI-compatible API on an 8 GB AMD RX 6600 | C++, Vulkan |
+| [SPIDERMAN](https://github.com/fauzanazz/SPIDERMAN) | Crawls Indonesian gambling sites and maps suspicious accounts and payment networks | FastAPI, React, Neo4j |
+| [obsidian-memory](https://github.com/fauzanazz/obsidian-memory) | Offline-first memory layer that shares context between AI coding agents and Obsidian | TypeScript, Bun, SQLite FTS5 |
 
-### `~/whoami`
+## Stack
 
-```yaml
-name: M Fauzan Azhim
-handle: fauzanazz
-into:
-  - real-time graphics & shaders
-  - VR and accessibility
-  - procedural generation
-  - small tools that save five minutes, built in five hours
-editor_config: more lines than my actual projects
-status: probably refactoring something that already worked
-```
-
-### `~/stack`
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=unity,cs,godot,blender,ts,python,rust,react,nodejs,git,linux,neovim&perline=12" alt="Tech stack" />
-</div>
-
-### `~/stats`
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=fauzanazz&theme=tokyonight" width="100%" alt="Profile details and contribution graph" />
-  <br />
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=fauzanazz&theme=tokyonight" alt="GitHub stats" />
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=fauzanazz&theme=tokyonight" alt="Repos per language" />
-  <br />
-  <img src="https://streak-stats.demolab.com/?user=fauzanazz&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</div>
-
----
-
-<div align="center">
-
-**If something here is useful, take it. If something is broken, [tell me](mailto:mfauzan.az23@gmail.com).**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=110&section=footer" width="100%" alt="" />
-
-</div>
+Python, TypeScript, Java, Go · FastAPI, Spring Boot, Django, Hono · PostgreSQL, Redis, RabbitMQ · React, Next.js · AWS, Terraform, Docker · RAG, MCP, pgvector, Qdrant
